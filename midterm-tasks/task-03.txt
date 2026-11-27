@@ -1,0 +1,1 @@
+This Java program collects student information and three grades, calculates the average, displays the letter or numeric grade equivalent, and determines whether the student passed or failed.
